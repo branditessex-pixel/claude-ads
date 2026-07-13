@@ -100,6 +100,30 @@ claude-ads/
 - Agents invoked via Task tool with `context: fork`, never via Bash
 - No hardcoded credentials; use MCP servers for external API access
 
+## Meta Ads MCP Priority (Brand It Essex)
+
+When working on Meta Ads tasks for act_825543067654742 (Brand It Essex Ltd), use this
+priority order to conserve Pipeboard's weekly trial limit:
+
+1. **Meta ads connector first** (fb5fb0a9 / `mcp__Meta_ads__*` or `mcp__fb5fb0a9__*`)
+   Use for: reads, insights, entity updates, budget changes, activating/pausing, campaign
+   creation, creative creation from uploaded assets.
+
+2. **Pipeboard only when required** (`mcp__meta_pipeboard__*` or `mcp__f7113151__*`)
+   Use ONLY for: `create_existing_post_ad_creative` (promoting existing Instagram posts).
+   This is the one operation the Meta ads connector cannot perform. Pipeboard has a weekly
+   trial command limit — do not use it for tasks the Meta connector can handle.
+
+3. **Never use both Pipeboard connections** for the same task — they share one trial limit.
+
+Key account identifiers:
+- Ad account: `act_825543067654742`
+- Facebook Page ID: `111340693572306`
+- Instagram account ID: `17841419621213558` (brandit.essex)
+- Campaign (follower acquisition): `120249386098120256`
+- Video ad set (£5/day): `120249387048740256`
+- Carousel ad set (£5/day): `120249472594790256`
+
 ## Release Blog Post
 
 After cutting a new release (git tag + `gh release create`), run:
