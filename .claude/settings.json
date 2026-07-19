@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_creatives",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_ad_entities",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_custom_audience",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_update_entity",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_create_campaign",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_dataset_quality",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_dataset_stats",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_dataset_details",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_field_context",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_ad_preview",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_ad_videos",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_ad_account_pages",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_create_ad",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_create_creative",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_ad_images",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_activate_entity",
+      "mcp__fb5fb0a9-8350-42e4-b015-a92d84895738__ads_get_ad_account_custom_audiences",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__get_ads",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__get_ad_creatives",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__get_insights",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__bulk_get_insights",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__get_instagram_posts",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__resolve_instagram_media",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__create_existing_post_ad_creative",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__create_ad",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__update_ad",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__update_adset",
+      "mcp__f7113151-780d-4d85-ac7d-5e7cb3076d7b__create_custom_audience",
+      "mcp__b6fc47cf-b040-4a2f-9950-5baedb409825__search_products",
+      "mcp__b6fc47cf-b040-4a2f-9950-5baedb409825__graphql_query"
+    ]
+  }
+}
